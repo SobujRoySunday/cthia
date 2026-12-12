@@ -1,0 +1,17 @@
+[project]
+name = "cthia"
+version = "0.1.0"
+description = "Personal lab and notes center for maths and AI experimentation and practice"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "ipykernel>=7.4.0",
+    "jupyter>=1.1.1",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "pandas>=3.1.2",
+    "scikit-learn>=1.10.0",
+    "scipy>=1.18.1",
+    "seaborn>=0.13.2",
+    "sympy>=1.14.0",
+]
